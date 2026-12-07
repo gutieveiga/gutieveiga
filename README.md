@@ -82,6 +82,12 @@ Atualmente complemento minha formação técnica com cursos extras para transfor
   <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gutieveiga&layout=compact&locale=pt-br&bg_color=000000&title_color=ffffff&text_color=d4d4d8&border_color=ffffff&border_radius=6" alt="Linguagens mais usadas" />
 </div>
 
+<!-- 👇 ESPAÇO EXCLUSIVO PARA O SEU GIF 👇 -->
+<div align="center">
+  <img width="500" src="star.gif" alt="Meu GIF" />
+</div>
+<!-- 👆 SUBSTITUA O SRC ACIMA PELO LINK DO GIF OU NOME DO ARQUIVO (EX: ./meu-gif.gif) 👆 -->
+
 <br/>
 
 <div align="center">
