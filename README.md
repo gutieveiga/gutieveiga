@@ -20,7 +20,7 @@
 
 ---
 
-<h3 align="center">👤 Sobre mim</h3>
+<h3 align="center">SOBRE MIM!</h3>
 
 <br/>
 
@@ -31,9 +31,9 @@ Opa! Que bom ver você por aqui. Sou o **Gutierrez** , estudante de desenvolvime
 Atualmente complemento minha formação técnica com cursos extras para transformar boas ideias em interfaces modernas e código cada vez mais sólido.
 
 * 🎓 Cursando **Técnico em Desenvolvimento** com foco prático em aplicações web
-* 💻Construindo **sites e sistemas web** com HTML, CSS e JavaScript
-*  Explorando os universos de **Web**, **Mobile** e **Inteligência Artificial**
-*  Movido por aprendizado contínuo, curiosidade e evolução constante
+* Construindo **sites e sistemas web** com HTML, CSS e JavaScript
+* Explorando os universos de **Web**, **Mobile** e **Inteligência Artificial**
+* Movido por aprendizado contínuo, curiosidade e evolução constante
 
 <br clear="right"/>
 
@@ -67,7 +67,7 @@ Atualmente complemento minha formação técnica com cursos extras para transfor
 
 ---
 
-<h3 align="center">📈 Estatísticas</h3>
+<h3 align="center">Estatísticas</h3>
 
 <br/>
 
