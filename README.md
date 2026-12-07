@@ -74,6 +74,6 @@ Olá! Sou **Gutierrez Veiga**, estudante de desenvolvimento em formação no **C
 <!-- SEU GIF DA GALERIA -->
 <!-- Substitua "./meu-gif.gif" pelo nome exato do arquivo que você subir no repositório (ou pelo link gerado ao arrastar o GIF no editor) -->
 <div align="center">
-  <img src="Tasm 2 Sui" width="600" alt="GIF Gutierrez Veiga" />
+  <img src="tasmgif" width="600" alt="GIF Gutierrez Veiga" />
 </div>
 
