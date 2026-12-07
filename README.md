@@ -1,79 +1,90 @@
 <!-- HEADER -->
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=190&section=header&text=Gutierrez%20Veiga&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Web%20%E2%80%A2%20Mobile%20%E2%80%A2%20Intelig%C3%AAncia%20Artificial&descAlignY=58&descSize=16&animation=fadeIn" alt="Header Gutierrez Veiga" />
-</div>
-
-<!-- ANIMAÇÃO DE CÓDIGO SUTIL -->
-<div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1000&color=E4E4E7&center=true&vCenter=true&width=650&lines=Construindo+sites+e+sistemas+web.;Explorando+Web%2C+Mobile+e+IA.;Transformando+ideias+em+c%C3%B3digo+todos+os+dias." alt="Typing SVG" />
+  <img width="100%" src="./banner.svg" alt="Banner Gutierrez Veiga" />
 </div>
 
 <br/>
 
-<!-- CONTADOR DE VISITAS E CONTATO -->
+<!-- LINKS E CONTADOR DE VISITAS -->
 <div align="center">
   <a href="https://instagram.com/gutieveiga" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@gutieveiga-18181b?style=for-the-badge&logo=instagram&logoColor=ffffff" alt="Instagram" />
+    <img src="https://img.shields.io/badge/INSTAGRAM-000000?style=for-the-badge&logo=instagram&logoColor=ffffff" alt="Instagram @gutieveiga" />
   </a>
   <a href="https://github.com/gutieveiga" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-gutieveiga-18181b?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=ffffff" alt="GitHub gutieveiga" />
   </a>
-  <img src="https://komarev.com/ghpvc/?username=gutieveiga&label=VISITAS&color=27272a&style=for-the-badge" alt="Contador de Visitas" />
+  <img src="https://komarev.com/ghpvc/?username=gutieveiga&label=VISITAS&color=000000&style=for-the-badge" alt="Contador de Visitas" />
 </div>
 
----
-
-### `// Sobre mim`
-
-Olá! Sou **Gutierrez Veiga**, estudante de desenvolvimento em formação no **Curso Técnico** e em constante evolução através de cursos complementares focados na criação de **sites e sistemas web**.
-
-* **Foco atual:** Construção de interfaces modernas e sistemas web funcionais.
-* **Áreas de interesse:** Desenvolvimento **Web**, **Mobile** e **Inteligência Artificial**.
-* **Objetivo:** Evoluir minha base técnica criando projetos reais, limpos e bem estruturados.
+<br/>
 
 ---
 
-### `// Tecnologias`
+<h3 align="center">👤 Sobre mim</h3>
+
+<br/>
+
+<img align="right" width="225" src="./star.gif" alt="Pixel Star" />
+
+Opa! Que bom ver você por aqui. Sou o **Gutierrez** , estudante de desenvolvimento no **Curso Técnico no SENAI**, dedicado a criar sites e sistemas web funcionais, bem estruturados e com visual limpo.
+
+Atualmente complemento minha formação técnica com cursos extras para transformar boas ideias em interfaces modernas e código cada vez mais sólido.
+
+* 🎓 Cursando **Técnico em Desenvolvimento** com foco prático em aplicações web
+* 💻Construindo **sites e sistemas web** com HTML, CSS e JavaScript
+*  Explorando os universos de **Web**, **Mobile** e **Inteligência Artificial**
+*  Movido por aprendizado contínuo, curiosidade e evolução constante
+
+<br clear="right"/>
+
+---
+
+<h3 align="center">⚙️ Tecnologias</h3>
+
+<br/>
 
 <div align="center">
-  <img src="https://img.shields.io/badge/HTML5-18181b?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-18181b?style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-18181b?style=for-the-badge&logo=javascript&logoColor=ffffff" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=ffffff" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=ffffff" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JAVASCRIPT-000000?style=for-the-badge&logo=javascript&logoColor=ffffff" alt="JavaScript" />
 </div>
+
+<br/>
 
 ---
 
-### `// Repositório em destaque`
+<h3 align="center"> Repositório em destaque</h3>
+
+<br/>
 
 <div align="center">
   <a href="https://github.com/gutieveiga/gutieveiga">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gutieveiga&repo=gutieveiga&bg_color=45,09090b,1c1c21&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&border_radius=12" alt="Repositório gutieveiga" />
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=gutieveiga&repo=gutieveiga&bg_color=000000&title_color=ffffff&text_color=d4d4d8&icon_color=ffffff&border_color=ffffff&border_radius=6" alt="Repositório gutieveiga" />
   </a>
 </div>
 
+<br/>
+
 ---
 
-### `// Estatísticas do GitHub`
+<h3 align="center">📈 Estatísticas</h3>
+
+<br/>
 
 <div align="center">
-  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=gutieveiga&show_icons=true&locale=pt-br&bg_color=45,09090b,1c1c21&title_color=ffffff&text_color=a1a1aa&icon_color=e4e4e7&border_color=27272a&border_radius=12" alt="Estatísticas do GitHub" />
-  <img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gutieveiga&layout=compact&locale=pt-br&bg_color=45,09090b,1c1c21&title_color=ffffff&text_color=a1a1aa&border_color=27272a&border_radius=12" alt="Linguagens mais usadas" />
+  <img height="175em" src="https://github-readme-stats.vercel.app/api?username=gutieveiga&show_icons=true&locale=pt-br&bg_color=000000&title_color=ffffff&text_color=d4d4d8&icon_color=ffffff&border_color=ffffff&ring_color=ffffff&border_radius=6" alt="Estatísticas do GitHub" />
+  <img height="175em" src="https://streak-stats.demolab.com?user=gutieveiga&locale=pt_BR&background=000000&border=ffffff&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=d4d4d8&sideLabels=d4d4d8&dates=a1a1aa&border_radius=6" alt="Sequência de Contribuições" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gutieveiga&bg_color=09090b&color=a1a1aa&line=e4e4e7&point=ffffff&area=true&area_color=27272a&border_color=27272a&radius=12&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de Contribuições" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=gutieveiga&layout=compact&locale=pt-br&bg_color=000000&title_color=ffffff&text_color=d4d4d8&border_color=ffffff&border_radius=6" alt="Linguagens mais usadas" />
 </div>
 
-<!-- FOOTER -->
+<br/>
+
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=110&section=footer" alt="Footer" />
-  
-</div>
-<!-- SEU GIF DA GALERIA -->
-<!-- Substitua "./meu-gif.gif" pelo nome exato do arquivo que você subir no repositório (ou pelo link gerado ao arrastar o GIF no editor) -->
-<div align="center">
-  <img src="tasmgif" width="600" alt="GIF Gutierrez Veiga" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=gutieveiga&bg_color=000000&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=27272a&border_color=ffffff&radius=6&custom_title=Gr%C3%A1fico%20de%20Contribui%C3%A7%C3%B5es" alt="Gráfico de Contribuições" />
 </div>
 
