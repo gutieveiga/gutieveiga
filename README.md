@@ -45,7 +45,7 @@ Opa, Sou o **Gutierrez Veiga!** Estudante do **Curso Técnico em Informática pa
 
 ---
 
-### Stack & Tecnologias
+### "//" Stack & Tecnologias
 
 <div align="center">
   <img src="https://img.shields.io/badge/HTML5-18181B?style=for-the-badge&logo=html5&logoColor=FAFAFA" alt="HTML5" />
@@ -59,7 +59,7 @@ Opa, Sou o **Gutierrez Veiga!** Estudante do **Curso Técnico em Informática pa
 
 ---
 
-### Repositório em Destaque
+###  "//" Repositório em Destaque
 
 <div align="center">
   <a href="https://github.com/gutieveiga/gutieveiga">
@@ -71,7 +71,7 @@ Opa, Sou o **Gutierrez Veiga!** Estudante do **Curso Técnico em Informática pa
 
 ---
 
-###  Estatísticas do GitHub
+### "//" Estatísticas do GitHub
 
 <div align="center">
   <img height="165em" src="https://github-readme-stats.vercel.app/api?username=gutieveiga&show_icons=true&locale=pt-br&bg_color=45,09090b,18181b&border_color=27272a&title_color=fafafa&text_color=a1a1aa&icon_color=e4e4e7&border_radius=12" alt="Estatísticas do GitHub" />
