@@ -1,3 +1,4 @@
+<img width="498" height="209" alt="Tasm 2 Suit The Amazing Spider-man 2 GIF – Tasm 2 suit The amazing spider-man 2 Web swinging – Ищите GIF-файлы и обменивайтесь ими" src="https://github.com/user-attachments/assets/86038636-3ef6-40d9-b8fb-75e7d11e0de3" />
 <!-- BANNER TOPO - ESTÉTICA DARK LIQUID GLASS -->
 <div align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:09090b,50:18181b,100:27272a&height=190&section=header&text=Gutierrez%20Veiga&fontSize=46&fontColor=fafafa&fontAlignY=38&desc=Iniciante%20mais%20da%20hora%20no%20SENAI%20Floripa&descSize=16&descColor=a1a1aa&descAlignY=58&animation=fadeIn" alt="Banner Gutierrez Veiga" />
@@ -25,7 +26,7 @@
 <!-- SEU GIF DA GALERIA -->
 <!-- Substitua "./meu-gif.gif" pelo nome exato do arquivo que você subir no repositório (ou pelo link gerado ao arrastar o GIF no editor) -->
 <div align="center">
-  <img src="GIF - Peter Parker.gif" width="600" alt="GIF Gutierrez Veiga" />
+  <img src="Tasm 2 Suit The Amazing Spider-man 2 GIF – Tasm 2 suit The amazing spider-man 2 Web swinging – Ищите GIF-файлы и обменивайтесь ими" width="600" alt="GIF Gutierrez Veiga" />
 </div>
 
 <br/>
